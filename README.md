@@ -1,0 +1,2 @@
+# magic-numbers-adventure
+wad
